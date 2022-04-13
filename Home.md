@@ -21,7 +21,8 @@ Upgrade from older [wiki page](https://neurodatascience.github.io/wiki.html)
 * Get a [Advanced Research Computing](https://alliancecan.ca/services/advanced-research-computing) (previously known as Compute Canada) account.
 
 * Set up your print account for the lab’s print card
-* Guidelines for everyday life in the lab
+
+## Guidelines for everyday life in the lab
 
 * In winter, we take off our boots and leave them on the plastic mat by the door. We leave indoor shoes in the office.
 
