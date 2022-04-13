@@ -11,8 +11,7 @@ Upgrade from older [wiki page](https://neurodatascience.github.io/wiki.html)
 
 * Attend weekly lab meetings on Wednesdays at 3:00 pm in NW125 (or for now, Zoom) (check in the slack for changes to place/time).
 
-* Before each lab meeting, fill in the meetings google doc with what you’ve been working on and anything you want to discuss (see Slack for 
-* link).
+* Before each lab meeting, fill in the meetings google doc with what you’ve been working on and anything you want to discuss (see Slack for link).
 
 * Add your information to this website: Fork this repository. Add your info to _data/people.yml Add a picture of yourself to the img/other/ folder
 
